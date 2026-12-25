@@ -6,7 +6,7 @@ export function merge(
   const result: number[] = [];
   let i = 0;
   let j = 0;
-  let k = collection_3.length - 1; // collection_3 is descending, walk backwards
+  let k = collection_3.length - 1;
 
   while (i < collection_1.length || j < collection_2.length || k >= 0) {
     const a = i < collection_1.length ? collection_1[i] : Infinity;
