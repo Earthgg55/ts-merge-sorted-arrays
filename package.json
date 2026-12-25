@@ -1,27 +1,12 @@
 {
   "name": "ts-merge-sorted-arrays",
   "version": "1.0.0",
-  "description": "TypeScript implementation of 3-way merge for sorted integer arrays without using any sort function",
-  "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
-    "start": "npm run build && node dist/index.js",
-    "test": "vitest run",
-    "test:watch": "vitest",
-    "test:coverage": "vitest run --coverage",
-    "typecheck": "tsc --noEmit"
+    "start": "node -e \"const { merge } = require('./dist/merge'); console.log(merge([0,3,5], [1,2,6], [7,4,0]))\"",
+    "test": "vitest run"
   },
-  "keywords": [
-    "typescript",
-    "merge",
-    "sorted-arrays",
-    "algorithm",
-    "unit-test"
-  ],
-  "license": "MIT",
   "devDependencies": {
-    "@types/node": "^22.10.0",
-    "@vitest/coverage-v8": "^3.0.5",
     "typescript": "^5.7.3",
     "vitest": "^3.0.5"
   }
