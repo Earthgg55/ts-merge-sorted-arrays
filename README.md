@@ -5,7 +5,10 @@
 ## Setup & Run
 
 ```bash
+# 1. Install dependencies
 npm install
+# 2. Compile and run example
 npm run build && npm start
+# 3. Run unit tests 
 npm test
 ```

@@ -1,6 +1,7 @@
 {
   "name": "ts-merge-sorted-arrays",
   "version": "1.0.0",
+  "prestart": "npm run build",
   "scripts": {
     "build": "tsc",
     "start": "node -e \"const { merge } = require('./dist/merge'); console.log(merge([0,3,5], [1,2,6], [7,4,0]))\"",
